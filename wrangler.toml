@@ -1,0 +1,14 @@
+name = "one-prompt-company"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+SLACK_BOT_TOKEN = ""
+SLACK_SIGNING_SECRET = ""
+ANTHROPIC_API_KEY = ""
+
+[[d1_databases]]
+binding = "DB"
+database_name = "agent-org-db"
+database_id = "placeholder"

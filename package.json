@@ -1,0 +1,21 @@
+{
+  "name": "one-prompt-company",
+  "version": "1.0.0",
+  "description": "Slack-native AI agent organization toolkit on Cloudflare Workers",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "dry-run": "wrangler deploy --dry-run",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.54.0",
+    "hono": "^4.7.10"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250516.0",
+    "typescript": "^5.7.3",
+    "wrangler": "^4.14.4"
+  }
+}
